@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Villa Posadas | Atención Médica de Excelencia en Puebla</title>
+<meta name="description" content="Clínica Villa Posadas en Puebla ofrece atención médica ambulatoria de alta calidad. Diagnósticos precisos, trato humano y médicos especializados. Agenda tu cita hoy.">
+<meta name="keywords" content="clínica Puebla, médicos Puebla, atención médica Villa Posadas, clínica ambulatoria Puebla, consulta médica Puebla">
+<meta property="og:title" content="Clínica Villa Posadas | Atención Médica de Excelencia">
+<meta property="og:description" content="Más de 78 pacientes satisfechos. Atención médica ambulatoria con diagnósticos precisos y trato humano en Puebla.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://clinicavillaposadas.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --teal-50: #E1F5EE;
+    --teal-100: #9FE1CB;
+    --teal-400: #1D9E75;
+    --teal-600: #0F6E56;
+    --teal-800: #085041;
+    --teal-900: #04342C;
+    --gray-50: #F7F6F2;
+    --gray-100: #EEECEA;
+    --gray-200: #D3D1C7;
+    --gray-600: #5F5E5A;
+    --gray-800: #444441;
+    --gray-900: #1a1a18;
+    --amber-400: #EF9F27;
+    --amber-600: #854F0B;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--gray-900);
+    background: #fff;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 6vw;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--gray-100);
+    transition: box-shadow 0.3s;
+  }
+  nav.scrolled { box-shadow: 0 2px 24px rgba(0,0,0,0.07); }
+
+  .nav-logo {
+    font-family: 'Fraunces', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--teal-600);
+    text-decoration: none;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .nav-logo .logo-mark {
+    width: 36px; height: 36px; background: var(--teal-400);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 0.85rem; font-weight: 600; font-family: 'DM Sans', sans-serif;
+  }
+
+  .nav-links {
+    display: flex; align-items: center; gap: 2rem; list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none; color: var(--gray-800); font-size: 0.9rem;
+    font-weight: 400; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--teal-600); }
+
+  .lang-btn {
+    background: var(--teal-50); border: 1px solid var(--teal-100);
+    color: var(--teal-800); font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem; font-weight: 500; padding: 6px 14px;
+    border-radius: 999px; cursor: pointer; transition: all 0.2s;
+    letter-spacing: 0.05em;
+  }
+  .lang-btn:hover { background: var(--teal-100); }
+
+  .nav-cta {
+    background: var(--teal-400); color: #fff;
+    text-decoration: none; padding: 8px 20px;
+    border-radius: 999px; font-size: 0.875rem; font-weight: 500;
+    transition: background 0.2s; white-space: nowrap;
+  }
+  .nav-cta:hover { background: var(--teal-600); }
+
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+  .hamburger span { width: 24px; height: 2px; background: var(--gray-800); border-radius: 2px; }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: center; gap: 4rem;
+    padding: 10rem 6vw 6rem;
+    background: linear-gradient(135deg, #fff 60%, var(--teal-50) 100%);
+    position: relative; overflow: hidden;
+  }
+
+  #hero::before {
+    content: '';
+    position: absolute; top: -100px; right: -100px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, var(--teal-50) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--teal-50); border: 1px solid var(--teal-100);
+    color: var(--teal-800); padding: 6px 16px;
+    border-radius: 999px; font-size: 0.8rem; font-weight: 500;
+    margin-bottom: 1.5rem;
+  }
+  .hero-badge .star { color: var(--amber-400); }
+
+  .hero-title {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 300; line-height: 1.1;
+    color: var(--gray-900); margin-bottom: 1.25rem;
+  }
+  .hero-title em { font-style: italic; color: var(--teal-600); }
+
+  .hero-sub {
+    font-size: 1.05rem; color: var(--gray-600);
+    max-width: 480px; margin-bottom: 2rem; line-height: 1.7;
+  }
+
+  .hero-stats {
+    display: flex; gap: 2.5rem; margin-bottom: 2.5rem;
+  }
+  .stat-num {
+    font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 600;
+    color: var(--teal-600); display: block;
+  }
+  .stat-lbl { font-size: 0.8rem; color: var(--gray-600); }
+
+  /* CONTACT FORM */
+  .contact-card {
+    background: #fff; border-radius: 20px;
+    padding: 2.5rem; box-shadow: 0 8px 48px rgba(0,0,0,0.1);
+    border: 1px solid var(--gray-100); position: relative; z-index: 1;
+  }
+  .contact-card h3 {
+    font-family: 'Fraunces', serif; font-size: 1.5rem;
+    font-weight: 400; margin-bottom: 0.4rem;
+  }
+  .contact-card p { font-size: 0.875rem; color: var(--gray-600); margin-bottom: 1.5rem; }
+
+  .form-group { margin-bottom: 1rem; }
+  .form-group label { display: block; font-size: 0.8rem; font-weight: 500; margin-bottom: 4px; color: var(--gray-800); }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 10px 14px;
+    border: 1.5px solid var(--gray-200); border-radius: 10px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.9rem;
+    color: var(--gray-900); background: var(--gray-50);
+    outline: none; transition: border-color 0.2s;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--teal-400); background: #fff;
+  }
+  .form-group textarea { resize: none; height: 80px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+
+  .btn-primary {
+    width: 100%; padding: 13px; background: var(--teal-400);
+    color: #fff; border: none; border-radius: 10px;
+    font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 500;
+    cursor: pointer; transition: background 0.2s, transform 0.1s;
+    margin-top: 0.5rem;
+  }
+  .btn-primary:hover { background: var(--teal-600); }
+  .btn-primary:active { transform: scale(0.99); }
+
+  .form-privacy { font-size: 0.75rem; color: var(--gray-600); text-align: center; margin-top: 0.75rem; }
+
+  /* SECTION SHARED */
+  section { padding: 6rem 6vw; }
+  .section-tag {
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--teal-400);
+    margin-bottom: 0.75rem;
+  }
+  .section-title {
+    font-family: 'Fraunces', serif; font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300; line-height: 1.15; margin-bottom: 1rem;
+  }
+  .section-title em { font-style: italic; color: var(--teal-600); }
+  .section-sub { color: var(--gray-600); max-width: 560px; margin-bottom: 3rem; }
+
+  /* SERVICES */
+  #servicios { background: var(--gray-50); }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .service-card {
+    background: #fff; border-radius: 16px; padding: 2rem;
+    border: 1px solid var(--gray-100);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.09);
+  }
+  .service-icon {
+    width: 52px; height: 52px; border-radius: 14px;
+    background: var(--teal-50); display: flex; align-items: center;
+    justify-content: center; margin-bottom: 1.25rem;
+  }
+  .service-icon svg { width: 26px; height: 26px; stroke: var(--teal-600); fill: none; stroke-width: 1.8; }
+  .service-card h4 {
+    font-family: 'Fraunces', serif; font-size: 1.15rem;
+    font-weight: 400; margin-bottom: 0.5rem;
+  }
+  .service-card p { font-size: 0.875rem; color: var(--gray-600); line-height: 1.6; }
+
+  /* WHY US */
+  #nosotros {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: center;
+    padding: 6rem 6vw;
+  }
+  .why-visual {
+    position: relative;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  }
+  .why-block {
+    background: var(--teal-50); border-radius: 16px;
+    padding: 1.75rem; border: 1px solid var(--teal-100);
+  }
+  .why-block.dark { background: var(--teal-400); color: #fff; }
+  .why-block.dark .wb-num, .why-block.dark p { color: rgba(255,255,255,0.85); }
+  .why-block.dark h5 { color: #fff; }
+  .wb-num {
+    font-family: 'Fraunces', serif; font-size: 2.25rem;
+    font-weight: 600; color: var(--teal-600); display: block;
+    line-height: 1; margin-bottom: 0.25rem;
+  }
+  .why-block h5 { font-size: 0.875rem; font-weight: 500; margin-bottom: 0.25rem; }
+  .why-block p { font-size: 0.8rem; color: var(--gray-600); line-height: 1.5; }
+
+  .why-list { list-style: none; display: flex; flex-direction: column; gap: 1.25rem; margin-top: 2rem; }
+  .why-item { display: flex; gap: 1rem; align-items: flex-start; }
+  .why-check {
+    flex-shrink: 0; width: 26px; height: 26px; background: var(--teal-50);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    margin-top: 2px;
+  }
+  .why-check svg { width: 14px; height: 14px; stroke: var(--teal-600); fill: none; stroke-width: 2.5; }
+  .why-item-text h5 { font-size: 0.95rem; font-weight: 500; margin-bottom: 2px; }
+  .why-item-text p { font-size: 0.85rem; color: var(--gray-600); }
+
+  /* REVIEWS */
+  #opiniones { background: var(--teal-900); color: #fff; }
+  #opiniones .section-title { color: #fff; }
+  #opiniones .section-sub { color: rgba(255,255,255,0.65); }
+  #opiniones .section-tag { color: var(--teal-100); }
+  .reviews-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .review-card {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px; padding: 1.75rem;
+  }
+  .review-stars { color: var(--amber-400); font-size: 0.9rem; margin-bottom: 1rem; }
+  .review-text { font-size: 0.9rem; line-height: 1.7; color: rgba(255,255,255,0.85); margin-bottom: 1.25rem; }
+  .review-author { display: flex; align-items: center; gap: 10px; }
+  .review-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--teal-400); display: flex; align-items: center;
+    justify-content: center; font-size: 0.75rem; font-weight: 500; color: #fff;
+  }
+  .review-name { font-size: 0.875rem; font-weight: 500; }
+  .review-date { font-size: 0.75rem; color: rgba(255,255,255,0.5); }
+
+  /* FAQ */
+  #faq { background: #fff; }
+  .faq-container { max-width: 720px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1px solid var(--gray-100); overflow: hidden;
+  }
+  .faq-q {
+    width: 100%; text-align: left; background: none; border: none;
+    padding: 1.5rem 0; display: flex; justify-content: space-between;
+    align-items: center; cursor: pointer; gap: 1rem;
+    font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 500;
+    color: var(--gray-900);
+  }
+  .faq-q .faq-icon {
+    flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--teal-50); display: flex; align-items: center;
+    justify-content: center; transition: transform 0.3s, background 0.2s;
+  }
+  .faq-q .faq-icon svg { width: 14px; height: 14px; stroke: var(--teal-600); fill: none; stroke-width: 2.5; }
+  .faq-q.open .faq-icon { transform: rotate(45deg); background: var(--teal-400); }
+  .faq-q.open .faq-icon svg { stroke: #fff; }
+  .faq-a {
+    max-height: 0; overflow: hidden; transition: max-height 0.35s ease;
+  }
+  .faq-a-inner { padding-bottom: 1.5rem; font-size: 0.9rem; color: var(--gray-600); line-height: 1.7; }
+
+  /* CTA */
+  #contacto {
+    background: var(--gray-50);
+    padding: 6rem 6vw;
+  }
+  .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .cta-info h2 {
+    font-family: 'Fraunces', serif; font-size: clamp(2rem, 3.5vw, 2.75rem);
+    font-weight: 300; line-height: 1.15; margin-bottom: 1rem;
+  }
+  .cta-info h2 em { font-style: italic; color: var(--teal-600); }
+  .cta-info p { color: var(--gray-600); margin-bottom: 2rem; }
+
+  .contact-items { display: flex; flex-direction: column; gap: 1.25rem; }
+  .contact-item { display: flex; gap: 1rem; align-items: flex-start; }
+  .contact-item-icon {
+    width: 42px; height: 42px; background: var(--teal-50);
+    border-radius: 12px; flex-shrink: 0; display: flex;
+    align-items: center; justify-content: center;
+  }
+  .contact-item-icon svg { width: 20px; height: 20px; stroke: var(--teal-600); fill: none; stroke-width: 1.8; }
+  .contact-item-text strong { display: block; font-size: 0.875rem; font-weight: 500; margin-bottom: 2px; }
+  .contact-item-text span { font-size: 0.875rem; color: var(--gray-600); }
+  .contact-item-text a { color: var(--teal-600); text-decoration: none; }
+  .contact-item-text a:hover { text-decoration: underline; }
+
+  .lgbtq-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: linear-gradient(90deg, #f87171, #fb923c, #facc15, #4ade80, #60a5fa, #a78bfa);
+    background-size: 200% auto;
+    color: transparent; -webkit-background-clip: text; background-clip: text;
+    font-size: 0.8rem; font-weight: 500; margin-top: 1rem; border: 1.5px solid #e5e7eb;
+    border-radius: 999px; padding: 4px 12px; border-image: none;
+  }
+  .lgbtq-badge { color: var(--gray-800); background: #fff; }
+
+  /* FOOTER */
+  footer {
+    background: var(--gray-900); color: rgba(255,255,255,0.6);
+    padding: 2rem 6vw; text-align: center; font-size: 0.8rem;
+  }
+  footer a { color: rgba(255,255,255,0.6); text-decoration: none; }
+  footer strong { color: rgba(255,255,255,0.85); }
+
+  /* MOBILE */
+  @media (max-width: 900px) {
+    #hero { grid-template-columns: 1fr; padding-top: 8rem; gap: 2.5rem; }
+    #nosotros { grid-template-columns: 1fr; gap: 2.5rem; }
+    .cta-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .nav-links.open {
+      display: flex; flex-direction: column; gap: 1rem;
+      position: fixed; top: 70px; left: 0; right: 0;
+      background: #fff; padding: 1.5rem 6vw 2rem;
+      border-bottom: 1px solid var(--gray-100);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    }
+  }
+
+  @media (max-width: 560px) {
+    .form-row { grid-template-columns: 1fr; }
+    .why-visual { grid-template-columns: 1fr; }
+    .hero-stats { gap: 1.5rem; }
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .fade-up { animation: fadeUp 0.7s ease both; }
+  .fade-up-2 { animation: fadeUp 0.7s 0.15s ease both; }
+  .fade-up-3 { animation: fadeUp 0.7s 0.3s ease both; }
+  .fade-up-4 { animation: fadeUp 0.7s 0.45s ease both; }
+
+  /* FORM SUCCESS */
+  .success-msg {
+    display: none; text-align: center; padding: 1.5rem;
+    color: var(--teal-800); font-weight: 500;
+  }
+  .success-msg svg { width: 48px; height: 48px; stroke: var(--teal-400); fill: none; stroke-width: 1.5; margin-bottom: 0.75rem; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="#" class="nav-logo">
+    <span class="logo-mark">VP</span>
+    <span id="nav-brand">Clínica Villa Posadas</span>
+  </a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#servicios" data-i18n="nav_services">Servicios</a></li>
+    <li><a href="#nosotros" data-i18n="nav_why">¿Por qué nosotros?</a></li>
+    <li><a href="#opiniones" data-i18n="nav_reviews">Opiniones</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contacto" data-i18n="nav_contact">Contacto</a></li>
+    <li><a href="#contacto" class="nav-cta" data-i18n="nav_cta">Agendar cita</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:12px;">
+    <button class="lang-btn" onclick="toggleLang()" id="lang-btn">EN</button>
+    <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge fade-up">
+      <span class="star">★★★★★</span>
+      <span id="badge-text">5.0 — 78 opiniones verificadas</span>
+    </div>
+    <h1 class="hero-title fade-up-2" id="hero-title">
+      Tu salud en <em>manos expertas</em>, cerca de ti.
+    </h1>
+    <p class="hero-sub fade-up-3" id="hero-sub">
+      Clínica ambulatoria en Puebla con médicos altamente calificados, diagnósticos precisos y un trato verdaderamente humano para ti y tu familia.
+    </p>
+    <div class="hero-stats fade-up-4">
+      <div>
+        <span class="stat-num">5.0</span>
+        <span class="stat-lbl" data-i18n="stat1">Calificación Google</span>
+      </div>
+      <div>
+        <span class="stat-num">78+</span>
+        <span class="stat-lbl" data-i18n="stat2">Pacientes felices</span>
+      </div>
+      <div>
+        <span class="stat-num">100%</span>
+        <span class="stat-lbl" data-i18n="stat3">Recomendados</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT FORM -->
+  <div class="contact-card fade-up-2">
+    <h3 id="form-title">Agenda tu consulta</h3>
+    <p id="form-sub">Sin costos ocultos. Respuesta en menos de 24 horas.</p>
+    <div id="form-wrap">
+      <div class="form-row">
+        <div class="form-group">
+          <label data-i18n="f_name">Nombre</label>
+          <input type="text" id="f-name" placeholder="Tu nombre" autocomplete="given-name">
+        </div>
+        <div class="form-group">
+          <label data-i18n="f_phone">Teléfono</label>
+          <input type="tel" id="f-phone" placeholder="222 000 0000" autocomplete="tel">
+        </div>
+      </div>
+      <div class="form-group">
+        <label data-i18n="f_email">Correo electrónico</label>
+        <input type="email" id="f-email" placeholder="correo@ejemplo.com" autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label data-i18n="f_service">Servicio de interés</label>
+        <select id="f-service">
+          <option value="" id="f-select-opt">Selecciona un servicio...</option>
+          <option data-i18n-opt="srv1">Consulta general</option>
+          <option data-i18n-opt="srv2">Medicina familiar</option>
+          <option data-i18n-opt="srv3">Diagnóstico y tratamiento</option>
+          <option data-i18n-opt="srv4">Pediatría</option>
+          <option data-i18n-opt="srv5">Otro</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label data-i18n="f_msg">Mensaje (opcional)</label>
+        <textarea id="f-msg" placeholder="Cuéntanos sobre tu situación..."></textarea>
+      </div>
+      <button class="btn-primary" onclick="submitForm()" id="form-btn">Solicitar cita →</button>
+      <p class="form-privacy" id="form-privacy">🔒 Tus datos están protegidos y son confidenciales.</p>
+    </div>
+    <div class="success-msg" id="success-msg">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div id="success-text">¡Gracias! Nos pondremos en contacto contigo pronto.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="servicios">
+  <p class="section-tag" data-i18n="srv_tag">Nuestros servicios</p>
+  <h2 class="section-title" id="srv-title">Atención integral para <em>toda tu familia</em></h2>
+  <p class="section-sub" id="srv-sub">Ofrecemos un amplio catálogo de servicios médicos ambulatorios con tecnología actualizada y personal comprometido con tu bienestar.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h4 id="srv_c1">Consulta General</h4>
+      <p id="srv_c1d">Evaluación médica completa para detectar, prevenir y tratar enfermedades con diagnósticos precisos y personalizados.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h4 id="srv_c2">Medicina Familiar</h4>
+      <p id="srv_c2d">Cuidado médico continuo para todos los miembros de tu familia, desde los más pequeños hasta los adultos mayores.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 12h6"/><path d="M12 9v6"/><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0"/></svg>
+      </div>
+      <h4 id="srv_c3">Diagnóstico y Tratamiento</h4>
+      <p id="srv_c3d">Tratamientos efectivos respaldados por diagnósticos precisos. Nuestros médicos explican cada paso del proceso.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <h4 id="srv_c4">Atención Preventiva</h4>
+      <p id="srv_c4d">Programas de prevención y seguimiento para mantener tu salud óptima y detectar condiciones antes de que avancen.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+      </div>
+      <h4 id="srv_c5">Consulta de Seguimiento</h4>
+      <p id="srv_c5d">Control y monitoreo de padecimientos crónicos o en recuperación. Acompañamiento continuo por parte de tu médico.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      </div>
+      <h4 id="srv_c6">Educación para la Salud</h4>
+      <p id="srv_c6d">Orientación clara y accesible para que entiendas tu diagnóstico y tomes decisiones informadas sobre tu bienestar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="nosotros">
+  <div class="why-visual">
+    <div class="why-block">
+      <span class="wb-num">5.0</span>
+      <h5 data-i18n="wb1h">Calificación perfecta</h5>
+      <p data-i18n="wb1p">Google Maps · 78 reseñas</p>
+    </div>
+    <div class="why-block dark">
+      <span class="wb-num">100%</span>
+      <h5 data-i18n="wb2h">Recomendados</h5>
+      <p data-i18n="wb2p">Por nuestros pacientes</p>
+    </div>
+    <div class="why-block dark">
+      <span class="wb-num">LGBTQ+</span>
+      <h5 data-i18n="wb3h">Espacio seguro</h5>
+      <p data-i18n="wb3p">Ambiente incluyente</p>
+    </div>
+    <div class="why-block">
+      <span class="wb-num">Toda</span>
+      <h5 data-i18n="wb4h">La familia</h5>
+      <p data-i18n="wb4p">Atención para todas las edades</p>
+    </div>
+  </div>
+
+  <div class="why-content">
+    <p class="section-tag" data-i18n="why_tag">¿Por qué elegirnos?</p>
+    <h2 class="section-title" id="why-title">Más que una clínica, <em>un equipo que te cuida</em></h2>
+    <p class="section-sub" id="why-sub">En Clínica Villa Posadas nos diferenciamos por combinar excelencia médica con un trato genuinamente humano.</p>
+    <ul class="why-list">
+      <li class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="why-item-text">
+          <h5 id="wi1h">Médicos altamente capacitados</h5>
+          <p id="wi1p">Nuestro equipo médico cuenta con años de experiencia y actualización continua para brindarte los mejores diagnósticos.</p>
+        </div>
+      </li>
+      <li class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="why-item-text">
+          <h5 id="wi2h">Trato humano y empático</h5>
+          <p id="wi2p">Te explicamos todo de manera clara y te acompañamos en cada etapa de tu proceso de salud.</p>
+        </div>
+      </li>
+      <li class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="why-item-text">
+          <h5 id="wi3h">Diagnósticos precisos</h5>
+          <p id="wi3p">Utilizamos metodologías actualizadas para identificar con exactitud tu condición y proponer el mejor tratamiento.</p>
+        </div>
+      </li>
+      <li class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="why-item-text">
+          <h5 id="wi4h">Ambiente incluyente y seguro</h5>
+          <p id="wi4p">Somos una clínica amigable con la comunidad LGBTQ+. Todos merecen atención médica digna y respetuosa.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="opiniones">
+  <p class="section-tag" data-i18n="rev_tag">Opiniones reales</p>
+  <h2 class="section-title" id="rev-title">Lo que dicen nuestros <em>pacientes</em></h2>
+  <p class="section-sub" id="rev-sub">Calificación 5.0 en Google Maps con más de 78 reseñas verificadas.</p>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text" id="rv1">"Excelente la atención de los doctores, un trato muy humano y sus diagnósticos son siempre acertados, buenas instalaciones y ubicación."</p>
+      <div class="review-author">
+        <div class="review-avatar">AV</div>
+        <div>
+          <div class="review-name">Alejandro Vera</div>
+          <div class="review-date" data-i18n="rv_date">Hace 2 meses</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text" id="rv2">"Muy buen lugar, principalmente muy buenos médicos y la atención correcta. Me han ayudado a salir adelante. Muchas gracias."</p>
+      <div class="review-author">
+        <div class="review-avatar">LM</div>
+        <div>
+          <div class="review-name">Lucy Merida Hidalgo</div>
+          <div class="review-date" data-i18n="rv_date2">Hace 2 meses</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text" id="rv3">"Muy buena atención, los médicos muy atinados en sus tratamientos, me trataron muy humanamente. Recomiendo la clínica al 100%."</p>
+      <div class="review-author">
+        <div class="review-avatar">VO</div>
+        <div>
+          <div class="review-name">Victor Omar Ocampo</div>
+          <div class="review-date" data-i18n="rv_date3">Hace 2 meses</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-container">
+    <p class="section-tag">FAQ</p>
+    <h2 class="section-title" id="faq-title">Preguntas <em>frecuentes</em></h2>
+    <p class="section-sub" id="faq-sub">¿Tienes dudas? Aquí respondemos las más comunes.</p>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        <span data-i18n="fq1">¿Necesito cita previa para ir a la clínica?</span>
+        <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner" data-i18n="fa1">Se recomienda agendar cita para garantizar tu atención en el horario deseado. Puedes hacerlo a través de este sitio web o llamándonos directamente al 222 373 1979.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        <span data-i18n="fq2">¿Cuáles son los horarios de atención?</span>
+        <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner" data-i18n="fa2">Abrimos de lunes a viernes de 11am a 7:30pm, y los sábados de 11am a 2:30pm. Los domingos permanecemos cerrados. Te recomendamos llamar para confirmar o agendar tu cita.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        <span data-i18n="fq3">¿Atienden a niños y adultos mayores?</span>
+        <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner" data-i18n="fa3">¡Sí! Somos una clínica de atención familiar. Atendemos a pacientes de todas las edades, desde niños hasta adultos mayores, con el mismo nivel de cuidado y profesionalismo.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        <span data-i18n="fq4">¿La clínica es amigable con la comunidad LGBTQ+?</span>
+        <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner" data-i18n="fa4">Absolutamente. Clínica Villa Posadas es un espacio incluyente y libre de discriminación. Toda persona merece atención médica digna y respetuosa, sin importar su identidad o expresión de género.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        <span data-i18n="fq5">¿Cómo llego a la clínica?</span>
+        <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner" data-i18n="fa5">Nos ubicamos en Blvd. San Felipe 67, Villa Posadas, 72060, Heroica Puebla de Zaragoza, Pue. Puedes buscarnos en Google Maps con el código "3Q9H+JW Heroica Puebla de Zaragoza".</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        <span data-i18n="fq6">¿Qué debo llevar a mi primera consulta?</span>
+        <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner" data-i18n="fa6">Para tu primera visita te pedimos identificación oficial, y si tienes estudios médicos previos (análisis, radiografías, etc.), tráelos para que nuestro médico pueda tener un panorama completo de tu salud.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / CONTACT -->
+<section id="contacto">
+  <div class="cta-grid">
+    <div class="cta-info">
+      <p class="section-tag" data-i18n="cta_tag">Contáctanos</p>
+      <h2 id="cta-title">¿Listo para cuidar <em>tu salud</em>?</h2>
+      <p id="cta-sub">Estamos aquí para ti. Agenda tu consulta hoy mismo o comunícate con nosotros por cualquiera de estos medios.</p>
+
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.5 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16z"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <strong data-i18n="ci_phone">Teléfono</strong>
+            <span><a href="tel:+522223731979">222 373 1979</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <strong data-i18n="ci_addr">Dirección</strong>
+            <span>Blvd. San Felipe 67, Villa Posadas,<br>72060 Puebla, Pue.</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <strong data-i18n="ci_hours">Horario</strong>
+            <span id="ci_hours_txt">Lun–Vie 11am–7:30pm · Sáb 11am–2:30pm · Dom cerrado</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.75rem;">
+        <strong style="display:block;font-size:0.875rem;font-weight:500;margin-bottom:0.75rem;" data-i18n="ci_maps">Cómo llegar</strong>
+        <a href="https://maps.google.com/?q=19.04082,-98.21335" target="_blank" rel="noopener" style="display:block;border-radius:14px;overflow:hidden;border:1.5px solid var(--gray-200);text-decoration:none;position:relative;cursor:pointer;">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgNTQwIiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjU0MCIgc3R5bGU9IndpZHRoOjEwMCU7aGVpZ2h0OmF1dG87ZGlzcGxheTpibG9jaztib3JkZXItcmFkaXVzOjE0cHg7Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLm1hcC1sYWJlbCB7IGZvbnQtZmFtaWx5OiBBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmOyB9CiAgICAgIC5zdHJlZXQtbWFqb3IgeyBmb250LXNpemU6MTFweDsgZm9udC13ZWlnaHQ6Ym9sZDsgZmlsbDojNjY2OyB9CiAgICAgIC5zdHJlZXQtbWlub3IgeyBmb250LXNpemU6OXB4OyBmaWxsOiM4ODg7IH0KICAgICAgLnN0cmVldC10aW55IHsgZm9udC1zaXplOjhweDsgZmlsbDojOTk5OyB9CiAgICAgIC5iYXJyaW8geyBmb250LXNpemU6MTBweDsgZmlsbDojYWFhOyBmb250LXN0eWxlOml0YWxpYzsgfQogICAgPC9zdHlsZT4KICA8L2RlZnM+CgogIDwhLS0gTUFQIEJBQ0tHUk9VTkQgLS0+CiAgPHJlY3Qgd2lkdGg9IjkwMCIgaGVpZ2h0PSI1NDAiIGZpbGw9IiNlYWU2ZGYiLz4KCiAgPCEtLSBMQVJHRSBCTE9DSyBGSUxMUyAoYnVpbGRpbmdzL2xhbmQpIC0tPgogIDwhLS0gUm93IDEgdG9wIC0tPgogIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMzUiIGhlaWdodD0iODgiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iMTU1IiB5PSIwIiB3aWR0aD0iMTEyIiBoZWlnaHQ9Ijg4IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjI4NyIgeT0iMCIgd2lkdGg9IjEwNSIgaGVpZ2h0PSI4OCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSI0MTIiIHk9IjAiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSI1MjAiIHk9IjAiIHdpZHRoPSIxMDUiIGhlaWdodD0iODgiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNjQ1IiB5PSIwIiB3aWR0aD0iMTEwIiBoZWlnaHQ9Ijg4IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9Ijc3NSIgeT0iMCIgd2lkdGg9IjEyNSIgaGVpZ2h0PSI4OCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KCiAgPCEtLSBSb3cgMiAtLT4KICA8cmVjdCB4PSIwIiB5PSIxMDgiIHdpZHRoPSIxMzUiIGhlaWdodD0iMTAwIiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjE1NSIgeT0iMTA4IiB3aWR0aD0iMTEyIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSIyODciIHk9IjEwOCIgd2lkdGg9IjEwNSIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNDEyIiB5PSIxMDgiIHdpZHRoPSI4OCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNTIwIiB5PSIxMDgiIHdpZHRoPSIxMDUiIGhlaWdodD0iMTAwIiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjY0NSIgeT0iMTA4IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSI3NzUiIHk9IjEwOCIgd2lkdGg9IjEyNSIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CgogIDwhLS0gUm93IDMgLS0+CiAgPHJlY3QgeD0iMCIgeT0iMjI4IiB3aWR0aD0iMTM1IiBoZWlnaHQ9IjEwNSIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSIxNTUiIHk9IjIyOCIgd2lkdGg9IjExMiIgaGVpZ2h0PSIxMDUiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iMjg3IiB5PSIyMjgiIHdpZHRoPSIxMDUiIGhlaWdodD0iMTA1IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjQxMiIgeT0iMjI4IiB3aWR0aD0iODgiIGhlaWdodD0iMTA1IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjUyMCIgeT0iMjI4IiB3aWR0aD0iMTA1IiBoZWlnaHQ9IjEwNSIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSI2NDUiIHk9IjIyOCIgd2lkdGg9IjExMCIgaGVpZ2h0PSIxMDUiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNzc1IiB5PSIyMjgiIHdpZHRoPSIxMjUiIGhlaWdodD0iMTA1IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgoKICA8IS0tIFJvdyA0IC0tPgogIDxyZWN0IHg9IjAiIHk9IjM1MyIgd2lkdGg9IjEzNSIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iMTU1IiB5PSIzNTMiIHdpZHRoPSIxMTIiIGhlaWdodD0iMTAwIiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjI4NyIgeT0iMzUzIiB3aWR0aD0iMTA1IiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSI0MTIiIHk9IjM1MyIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KICA8cmVjdCB4PSI1MjAiIHk9IjM1MyIgd2lkdGg9IjEwNSIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNjQ1IiB5PSIzNTMiIHdpZHRoPSIxMTAiIGhlaWdodD0iMTAwIiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9Ijc3NSIgeT0iMzUzIiB3aWR0aD0iMTI1IiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2RhZGFkMCIgcng9IjEiLz4KCiAgPCEtLSBSb3cgNSBib3R0b20gLS0+CiAgPHJlY3QgeD0iMCIgeT0iNDczIiB3aWR0aD0iMTM1IiBoZWlnaHQ9IjY3IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjE1NSIgeT0iNDczIiB3aWR0aD0iMTEyIiBoZWlnaHQ9IjY3IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjI4NyIgeT0iNDczIiB3aWR0aD0iMTA1IiBoZWlnaHQ9IjY3IiBmaWxsPSIjZGFkYWQwIiByeD0iMSIvPgogIDxyZWN0IHg9IjQxMiIgeT0iNDczIiB3aWR0aD0iODgiIGhlaWdodD0iNjciIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNTIwIiB5PSI0NzMiIHdpZHRoPSIxMDUiIGhlaWdodD0iNjciIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNjQ1IiB5PSI0NzMiIHdpZHRoPSIxMTAiIGhlaWdodD0iNjciIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CiAgPHJlY3QgeD0iNzc1IiB5PSI0NzMiIHdpZHRoPSIxMjUiIGhlaWdodD0iNjciIGZpbGw9IiNkYWRhZDAiIHJ4PSIxIi8+CgogIDwhLS0gSE9SSVpPTlRBTCBTVFJFRVRTICh3aGl0ZSByb2FkcykgLS0+CiAgPCEtLSBNYWluIGhvcml6b250YWwgc3RyZWV0cyAtLT4KICA8cmVjdCB4PSIwIiB5PSI4OCIgd2lkdGg9IjkwMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjAiIHk9IjIwOCIgd2lkdGg9IjkwMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjAiIHk9IjMzMyIgd2lkdGg9IjkwMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjAiIHk9IjQ1MyIgd2lkdGg9IjkwMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgoKICA8IS0tIERhc2hlZCBjZW50ZXIgbGluZXMgb24gbWFqb3IgaG9yaXpvbnRhbCAtLT4KICA8bGluZSB4MT0iMCIgeTE9Ijk4IiB4Mj0iOTAwIiB5Mj0iOTgiIHN0cm9rZT0iI2Y1Yzg0MiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjE0LDEwIiBvcGFjaXR5PSIwLjYiLz4KICA8bGluZSB4MT0iMCIgeTE9IjIxOCIgeDI9IjkwMCIgeTI9IjIxOCIgc3Ryb2tlPSIjZjVjODQyIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iMTQsMTAiIG9wYWNpdHk9IjAuNSIvPgoKICA8IS0tIFZFUlRJQ0FMIFNUUkVFVFMgLS0+CiAgPHJlY3QgeD0iMTM1IiB5PSIwIiB3aWR0aD0iMjAiIGhlaWdodD0iNTQwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMjY3IiB5PSIwIiB3aWR0aD0iMjAiIGhlaWdodD0iNTQwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMzkyIiB5PSIwIiB3aWR0aD0iMjAiIGhlaWdodD0iNTQwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iNTAwIiB5PSIwIiB3aWR0aD0iMjAiIGhlaWdodD0iNTQwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iNjI1IiB5PSIwIiB3aWR0aD0iMjAiIGhlaWdodD0iNTQwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iNzU1IiB5PSIwIiB3aWR0aD0iMjAiIGhlaWdodD0iNTQwIiBmaWxsPSIjZmZmIi8+CgogIDwhLS0gRElBR09OQUwgQk9VTEVWQVJEIFNBTiBGRUxJUEUgKG1haW4gZGlhZ29uYWwgcm9hZCkgLS0+CiAgPCEtLSBTaGFkb3cvYm9yZGVyIG9mIGRpYWdvbmFsIC0tPgogIDxsaW5lIHgxPSIzMTAiIHkxPSIwIiB4Mj0iNDYwIiB5Mj0iNTQwIiBzdHJva2U9IiNlMGRkZDUiIHN0cm9rZS13aWR0aD0iMzYiLz4KICA8IS0tIFJvYWQgc3VyZmFjZSAtLT4KICA8bGluZSB4MT0iMzEwIiB5MT0iMCIgeDI9IjQ2MCIgeTI9IjU0MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjI4Ii8+CiAgPCEtLSBDZW50ZXIgZGFzaGVkIGxpbmUgLS0+CiAgPGxpbmUgeDE9IjMxMCIgeTE9IjAiIHgyPSI0NjAiIHkyPSI1NDAiIHN0cm9rZT0iI2Y1Yzg0MiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjE4LDEyIiBvcGFjaXR5PSIwLjYiLz4KCiAgPCEtLSBESUFHT05BTCBEaWFnIDE1IGRlIE1heW8gKHVwcGVyIHJpZ2h0KSAtLT4KICA8bGluZSB4MT0iNTcwIiB5MT0iMCIgeDI9IjcyMCIgeTI9IjMwMCIgc3Ryb2tlPSIjZThlNWRjIiBzdHJva2Utd2lkdGg9IjIyIi8+CiAgPGxpbmUgeDE9IjU3MCIgeTE9IjAiIHgyPSI3MjAiIHkyPSIzMDAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxNiIvPgoKICA8IS0tIERJQUdPTkFMIEF2IFR1cnF1ZXNhIChsb3dlciBsZWZ0IGFyZWEpIC0tPgogIDxsaW5lIHgxPSIwIiB5MT0iMjIwIiB4Mj0iMjAwIiB5Mj0iNDUzIiBzdHJva2U9IiNlMGRkZDUiIHN0cm9rZS13aWR0aD0iMjAiLz4KICA8bGluZSB4MT0iMCIgeTE9IjIyMCIgeDI9IjIwMCIgeTI9IjQ1MyIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjE0Ii8+CgogIDwhLS0gRElBR09OQUwgRXNtZXJhbGRhIC0tPgogIDxsaW5lIHgxPSIxMzUiIHkxPSI4OCIgeDI9IjMwNSIgeTI9IjQ1MyIgc3Ryb2tlPSIjZTBkZGQ1IiBzdHJva2Utd2lkdGg9IjIwIi8+CiAgPGxpbmUgeDE9IjEzNSIgeTE9Ijg4IiB4Mj0iMzA1IiB5Mj0iNDUzIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMTQiLz4KCiAgPCEtLSBJbnRlcnNlY3Rpb24gZmlsbHMgKGtlZXAgaW50ZXJzZWN0aW9ucyBjbGVhbikgLS0+CiAgPHJlY3QgeD0iMTM1IiB5PSI4OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMjY3IiB5PSI4OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMzkyIiB5PSI4OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iNTAwIiB5PSI4OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iNjI1IiB5PSI4OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMTM1IiB5PSIyMDgiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjI2NyIgeT0iMjA4IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmYiLz4KICA8cmVjdCB4PSIzOTIiIHk9IjIwOCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iNTAwIiB5PSIyMDgiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjYyNSIgeT0iMjA4IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmYiLz4KICA8cmVjdCB4PSIxMzUiIHk9IjMzMyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMjY3IiB5PSIzMzMiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjM5MiIgeT0iMzMzIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmYiLz4KICA8cmVjdCB4PSI1MDAiIHk9IjMzMyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iNjI1IiB5PSIzMzMiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjEzNSIgeT0iNDUzIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmYiLz4KICA8cmVjdCB4PSIyNjciIHk9IjQ1MyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMzkyIiB5PSI0NTMiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjUwMCIgeT0iNDUzIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmYiLz4KCiAgPCEtLSBTVFJFRVQgTkFNRSBMQUJFTFMgLS0+CiAgPCEtLSBCbHZkIFNhbiBGZWxpcGUgKGRpYWdvbmFsIGxhYmVsLCByb3RhdGVkKSAtLT4KICA8dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNTIsMjkwKSByb3RhdGUoNzQpIiBjbGFzcz0ibWFwLWxhYmVsIHN0cmVldC1tYWpvciIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Qmx2ZC4gU2FuIEZlbGlwZTwvdGV4dD4KCiAgPCEtLSBIb3Jpem9udGFsIHN0cmVldHMgLS0+CiAgPHRleHQgeD0iNjgiIHk9IjEwMiIgY2xhc3M9Im1hcC1sYWJlbCBzdHJlZXQtbWlub3IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkMuIDM5IE50ZS48L3RleHQ+CiAgPHRleHQgeD0iNTkwIiB5PSIxMDIiIGNsYXNzPSJtYXAtbGFiZWwgc3RyZWV0LW1pbm9yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DLiAzOSBOdGUuPC90ZXh0PgogIDx0ZXh0IHg9IjY4IiB5PSIyMjIiIGNsYXNzPSJtYXAtbGFiZWwgc3RyZWV0LW1pbm9yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DLiAzNyBBIE50ZS48L3RleHQ+CiAgPHRleHQgeD0iNTgwIiB5PSIyMjIiIGNsYXNzPSJtYXAtbGFiZWwgc3RyZWV0LW1pbm9yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DLiAzNyBBIE50ZS48L3RleHQ+CiAgPHRleHQgeD0iMjAwIiB5PSIzNDgiIGNsYXNzPSJtYXAtbGFiZWwgc3RyZWV0LW1pbm9yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DLiAxNiBQdGUuPC90ZXh0PgogIDx0ZXh0IHg9IjU4MCIgeT0iMzQ4IiBjbGFzcz0ibWFwLWxhYmVsIHN0cmVldC1taW5vciIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Qy4gMTYgUHRlLjwvdGV4dD4KICA8dGV4dCB4PSIyMDAiIHk9IjQ2OCIgY2xhc3M9Im1hcC1sYWJlbCBzdHJlZXQtdGlueSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTUgZGUgTWF5bzwvdGV4dD4KICA8dGV4dCB4PSI3MDAiIHk9IjQ2OCIgY2xhc3M9Im1hcC1sYWJlbCBzdHJlZXQtdGlueSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTUgZGUgTWF5bzwvdGV4dD4KCiAgPCEtLSBWZXJ0aWNhbCBzdHJlZXRzIC0tPgogIDx0ZXh0IHg9IjE0NSIgeT0iNjAiIGNsYXNzPSJtYXAtbGFiZWwgc3RyZWV0LXRpbnkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1NSw1NSkgcm90YXRlKC05MCkgdHJhbnNsYXRlKC0xMCwwKSI+Qy4gMjIgQSBQdGUuPC90ZXh0PgogIDx0ZXh0IHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiw0MjApIHJvdGF0ZSgtOTApIiBjbGFzcz0ibWFwLWxhYmVsIHN0cmVldC1taW5vciIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Qy4gMzcgQiBOdGUuPC90ZXh0PgogIDx0ZXh0IHRyYW5zZm9ybT0idHJhbnNsYXRlKDYzNyw0MjApIHJvdGF0ZSgtOTApIiBjbGFzcz0ibWFwLWxhYmVsIHN0cmVldC1taW5vciIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Qy4gMzkgTnRlLjwvdGV4dD4KICA8dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NjcsMzgwKSByb3RhdGUoLTkwKSIgY2xhc3M9Im1hcC1sYWJlbCBzdHJlZXQtbWlub3IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkMuIDIyIEEgUHRlLjwvdGV4dD4KCiAgPCEtLSBEaWFnb25hbHMgbGFiZWxzIC0tPgogIDx0ZXh0IHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4NSwyNzApIHJvdGF0ZSg1NykiIGNsYXNzPSJtYXAtbGFiZWwgc3RyZWV0LW1pbm9yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Fc21lcmFsZGE8L3RleHQ+CiAgPHRleHQgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODUsMzMwKSByb3RhdGUoNDkpIiBjbGFzcz0ibWFwLWxhYmVsIHN0cmVldC10aW55IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Bdi4gVHVycXVlc2E8L3RleHQ+CiAgPHRleHQgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjM1LDE0MCkgcm90YXRlKDYwKSIgY2xhc3M9Im1hcC1sYWJlbCBzdHJlZXQtbWlub3IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRpYWcuIDE1IGRlIE1heW88L3RleHQ+CgogIDwhLS0gTmVpZ2hib3Job29kIGxhYmVscyAtLT4KICA8dGV4dCB4PSI2OCIgeT0iMTYwIiBjbGFzcz0ibWFwLWxhYmVsIGJhcnJpbyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVkZXJuYWw8L3RleHQ+CiAgPHRleHQgeD0iNjgiIHk9IjM5MCIgY2xhc3M9Im1hcC1sYWJlbCBiYXJyaW8iIHRleHQtYW5jaG9yPSJtaWRkbGUiPlphZmlybzwvdGV4dD4KICA8dGV4dCB4PSI2OCIgeT0iMjkwIiBjbGFzcz0ibWFwLWxhYmVsIGJhcnJpbyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RGlhbWFudGU8L3RleHQ+CgogIDwhLS0gQlVTIFNUT1AgaWNvbnMgKHNtYWxsIHJlY3RhbmdsZXMgbGlrZSBHb29nbGUgTWFwcykgLS0+CiAgPHJlY3QgeD0iMzk5IiB5PSIyMTciIHdpZHRoPSIxMyIgaGVpZ2h0PSIxMyIgcng9IjIiIGZpbGw9IiM2OGEwY2UiIG9wYWNpdHk9IjAuOCIvPgogIDx0ZXh0IHg9IjQwNSIgeT0iMjI3IiBjbGFzcz0ibWFwLWxhYmVsIiBmb250LXNpemU9IjgiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5CPC90ZXh0PgogIDxyZWN0IHg9IjYxNyIgeT0iMzI3IiB3aWR0aD0iMTMiIGhlaWdodD0iMTMiIHJ4PSIyIiBmaWxsPSIjNjhhMGNlIiBvcGFjaXR5PSIwLjgiLz4KICA8dGV4dCB4PSI2MjMiIHk9IjMzNyIgY2xhc3M9Im1hcC1sYWJlbCIgZm9udC1zaXplPSI4IiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD4KICA8cmVjdCB4PSI3NTUiIHk9IjIwNyIgd2lkdGg9IjEzIiBoZWlnaHQ9IjEzIiByeD0iMiIgZmlsbD0iIzY4YTBjZSIgb3BhY2l0eT0iMC44Ii8+CiAgPHRleHQgeD0iNzYxIiB5PSIyMTciIGNsYXNzPSJtYXAtbGFiZWwiIGZvbnQtc2l6ZT0iOCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkI8L3RleHQ+CgogIDwhLS0gQ0xJTklDIElDT04gKGhvdXNlIHBpbiBsaWtlIEdvb2dsZSBNYXBzKSB1cHBlciByaWdodCBhcmVhIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYyMCw2OCkiPgogICAgPGNpcmNsZSBjeD0iMCIgY3k9IjAiIHI9IjE4IiBmaWxsPSIjZjA2IiBvcGFjaXR5PSIwLjE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iMCIgcj0iMTQiIGZpbGw9IiNlNTM5MzUiLz4KICAgIDx0ZXh0IHg9IjAiIHk9IjUiIGNsYXNzPSJtYXAtbGFiZWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKMgjwvdGV4dD4KICA8L2c+CgogIDwhLS0gTUFQIFBJTiAobWFpbiByZWQgcGluIGZvciBjbGluaWMgbG9jYXRpb24pIC0tPgogIDwhLS0gUGluIGF0IGFwcHJveCBpbnRlcnNlY3Rpb24gb2YgQmx2ZCBTYW4gRmVsaXBlIGFuZCBDLjM3IEEgTnRlIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM1OCwyMTgpIj4KICAgIDwhLS0gT3V0ZXIgZ2xvdyAtLT4KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSIwIiByPSIzMiIgZmlsbD0iI0VBNDMzNSIgb3BhY2l0eT0iMC4xMiIvPgogICAgPGNpcmNsZSBjeD0iMCIgY3k9IjAiIHI9IjIyIiBmaWxsPSIjRUE0MzM1IiBvcGFjaXR5PSIwLjE4Ii8+CiAgICA8IS0tIFBpbiBib2R5IC0tPgogICAgPGVsbGlwc2UgY3g9IjAiIGN5PSItNCIgcng9IjIwIiByeT0iMjIiIGZpbGw9IiNFQTQzMzUiLz4KICAgIDwhLS0gUGluIGhvbGUgLS0+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTciIHI9IjgiIGZpbGw9IiNmZmYiLz4KICAgIDwhLS0gUGluIHRhaWwgLS0+CiAgICA8cG9seWdvbiBwb2ludHM9IjAsMTggLTgsNCA4LDQiIGZpbGw9IiNjNjI4MjgiLz4KICAgIDwhLS0gU2hpbmUgLS0+CiAgICA8ZWxsaXBzZSBjeD0iLTUiIGN5PSItMTQiIHJ4PSI1IiByeT0iNCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4yNSIgdHJhbnNmb3JtPSJyb3RhdGUoLTIwLC01LC0xNCkiLz4KICA8L2c+CgogIDwhLS0gQ0xJTklDIExBQkVMIENBTExPVVQgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzcwLDE3NSkiPgogICAgPCEtLSBTaGFkb3cgLS0+CiAgICA8cmVjdCB4PSIyIiB5PSIzIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjM0IiByeD0iOCIgZmlsbD0icmdiYSgwLDAsMCwwLjEyKSIvPgogICAgPCEtLSBXaGl0ZSBwaWxsIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIzNCIgcng9IjgiIGZpbGw9IiNmZmYiLz4KICAgIDwhLS0gVGV4dCAtLT4KICAgIDx0ZXh0IHg9IjEzIiB5PSIxNSIgY2xhc3M9Im1hcC1sYWJlbCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMzMzMiPkNsw61uaWNhIFZpbGxhIFBvc2FkYXM8L3RleHQ+CiAgICA8dGV4dCB4PSIxMyIgeT0iMjgiIGNsYXNzPSJtYXAtbGFiZWwiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iI0VBNDMzNSI+4piF4piF4piF4piF4piFPC90ZXh0PgogICAgPHRleHQgeD0iNTIiIHk9IjI4IiBjbGFzcz0ibWFwLWxhYmVsIiBmb250LXNpemU9IjkiIGZpbGw9IiM4ODgiPjUuMCAoNzgpPC90ZXh0PgogIDwvZz4KCiAgPCEtLSBHb29nbGUgTWFwcyB3YXRlcm1hcmsgLS0+CiAgPHRleHQgeD0iODg4IiB5PSI1MzIiIGNsYXNzPSJtYXAtbGFiZWwiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzk5OSIgdGV4dC1hbmNob3I9ImVuZCI+wqkgR29vZ2xlIE1hcHM8L3RleHQ+CgogIDwhLS0gTWFwIGNvbnRyb2xzIHNpbXVsYXRpb24gKHRvcCByaWdodCBjb3JuZXIpIC0tPgogIDxyZWN0IHg9Ijg1OCIgeT0iOCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC45MiIvPgogIDx0ZXh0IHg9Ijg3NCIgeT0iMjgiIGNsYXNzPSJtYXAtbGFiZWwiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiM2NjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPis8L3RleHQ+Cjwvc3ZnPg==" alt="Mapa de Clínica Villa Posadas en Blvd. San Felipe 67, Villa Posadas, Puebla" style="width:100%;height:auto;display:block;border-radius:14px;"/>
+          <div style="position:absolute;bottom:10px;right:10px;">
+            <span style="background:#fff;color:#1D9E75;font-size:0.75rem;font-weight:500;padding:5px 12px;border-radius:999px;border:1px solid #D3D1C7;box-shadow:0 2px 8px rgba(0,0,0,0.12);" data-i18n="ci_maps_link">Ver en Google Maps →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- CTA FORM -->
+    <div class="contact-card">
+      <h3 id="cta-form-title">Solicita tu cita ahora</h3>
+      <p id="cta-form-sub">Completa el formulario y te contactaremos a la brevedad.</p>
+      <div id="cta-form-wrap">
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="f_name">Nombre</label>
+            <input type="text" id="cf-name" placeholder="Tu nombre" autocomplete="given-name">
+          </div>
+          <div class="form-group">
+            <label data-i18n="f_phone">Teléfono</label>
+            <input type="tel" id="cf-phone" placeholder="222 000 0000" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="f_email">Correo electrónico</label>
+          <input type="email" id="cf-email" placeholder="correo@ejemplo.com" autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label data-i18n="f_service">Servicio de interés</label>
+          <select id="cf-service">
+            <option value="" data-i18n="f_select_opt">Selecciona un servicio...</option>
+            <option data-i18n-opt="srv1">Consulta general</option>
+            <option data-i18n-opt="srv2">Medicina familiar</option>
+            <option data-i18n-opt="srv3">Diagnóstico y tratamiento</option>
+            <option data-i18n-opt="srv4">Pediatría</option>
+            <option data-i18n-opt="srv5">Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-i18n="f_msg">Mensaje (opcional)</label>
+          <textarea id="cf-msg" placeholder="Cuéntanos sobre tu situación..."></textarea>
+        </div>
+        <button class="btn-primary" onclick="submitCTAForm()" id="cta-form-btn">Solicitar cita →</button>
+        <p class="form-privacy" data-i18n="f_privacy">🔒 Tus datos están protegidos y son confidenciales.</p>
+      </div>
+      <div class="success-msg" id="cta-success-msg">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        <div id="cta-success-text">¡Gracias! Nos pondremos en contacto contigo pronto.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <strong>Clínica Villa Posadas</strong> · Blvd. San Felipe 67, Villa Posadas, Puebla · <a href="tel:+522223731979">222 373 1979</a></p>
+  <p style="margin-top:0.5rem; font-size:0.75rem;">Diseñado para tu bienestar · Puebla, México</p>
+</footer>
+
+<script>
+// ===== LANGUAGE DATA =====
+const i18n = {
+  es: {
+    nav_services: "Servicios",
+    nav_why: "¿Por qué nosotros?",
+    nav_reviews: "Opiniones",
+    nav_contact: "Contacto",
+    nav_cta: "Agendar cita",
+    stat1: "Calificación Google",
+    stat2: "Pacientes felices",
+    stat3: "Recomendados",
+    badge_text: "5.0 — 78 opiniones verificadas",
+    hero_title: 'Tu salud en <em>manos expertas</em>, cerca de ti.',
+    hero_sub: "Clínica ambulatoria en Puebla con médicos altamente calificados, diagnósticos precisos y un trato verdaderamente humano para ti y tu familia.",
+    form_title: "Agenda tu consulta",
+    form_sub: "Sin costos ocultos. Respuesta en menos de 24 horas.",
+    f_name: "Nombre",
+    f_phone: "Teléfono",
+    f_email: "Correo electrónico",
+    f_service: "Servicio de interés",
+    f_select_opt: "Selecciona un servicio...",
+    f_msg: "Mensaje (opcional)",
+    f_ph_name: "Tu nombre",
+    f_ph_phone: "222 000 0000",
+    f_ph_email: "correo@ejemplo.com",
+    f_ph_msg: "Cuéntanos sobre tu situación...",
+    f_privacy: "🔒 Tus datos están protegidos y son confidenciales.",
+    form_btn: "Solicitar cita →",
+    success_text: "¡Gracias! Nos pondremos en contacto contigo pronto.",
+    srv_tag: "Nuestros servicios",
+    srv_title: 'Atención integral para <em>toda tu familia</em>',
+    srv_sub: "Ofrecemos un amplio catálogo de servicios médicos ambulatorios con tecnología actualizada y personal comprometido con tu bienestar.",
+    srv1: "Consulta general", srv2: "Medicina familiar",
+    srv3: "Diagnóstico y tratamiento", srv4: "Pediatría", srv5: "Otro",
+    srv_c1: "Consulta General",
+    srv_c1d: "Evaluación médica completa para detectar, prevenir y tratar enfermedades con diagnósticos precisos y personalizados.",
+    srv_c2: "Medicina Familiar",
+    srv_c2d: "Cuidado médico continuo para todos los miembros de tu familia, desde los más pequeños hasta los adultos mayores.",
+    srv_c3: "Diagnóstico y Tratamiento",
+    srv_c3d: "Tratamientos efectivos respaldados por diagnósticos precisos. Nuestros médicos explican cada paso del proceso.",
+    srv_c4: "Atención Preventiva",
+    srv_c4d: "Programas de prevención y seguimiento para mantener tu salud óptima y detectar condiciones antes de que avancen.",
+    srv_c5: "Consulta de Seguimiento",
+    srv_c5d: "Control y monitoreo de padecimientos crónicos o en recuperación. Acompañamiento continuo por parte de tu médico.",
+    srv_c6: "Educación para la Salud",
+    srv_c6d: "Orientación clara y accesible para que entiendas tu diagnóstico y tomes decisiones informadas sobre tu bienestar.",
+    wb1h: "Calificación perfecta", wb1p: "Google Maps · 78 reseñas",
+    wb2h: "Recomendados", wb2p: "Por nuestros pacientes",
+    wb3h: "Espacio seguro", wb3p: "Ambiente incluyente",
+    wb4h: "La familia", wb4p: "Atención para todas las edades",
+    why_tag: "¿Por qué elegirnos?",
+    why_title: 'Más que una clínica, <em>un equipo que te cuida</em>',
+    why_sub: "En Clínica Villa Posadas nos diferenciamos por combinar excelencia médica con un trato genuinamente humano.",
+    wi1h: "Médicos altamente capacitados",
+    wi1p: "Nuestro equipo médico cuenta con años de experiencia y actualización continua para brindarte los mejores diagnósticos.",
+    wi2h: "Trato humano y empático",
+    wi2p: "Te explicamos todo de manera clara y te acompañamos en cada etapa de tu proceso de salud.",
+    wi3h: "Diagnósticos precisos",
+    wi3p: "Utilizamos metodologías actualizadas para identificar con exactitud tu condición y proponer el mejor tratamiento.",
+    wi4h: "Ambiente incluyente y seguro",
+    wi4p: "Somos una clínica amigable con la comunidad LGBTQ+. Todos merecen atención médica digna y respetuosa.",
+    rev_tag: "Opiniones reales",
+    rev_title: 'Lo que dicen nuestros <em>pacientes</em>',
+    rev_sub: "Calificación 5.0 en Google Maps con más de 78 reseñas verificadas.",
+    rv1: '"Excelente la atención de los doctores, un trato muy humano y sus diagnósticos son siempre acertados, buenas instalaciones y ubicación."',
+    rv2: '"Muy buen lugar, principalmente muy buenos médicos y la atención correcta. Me han ayudado a salir adelante. Muchas gracias."',
+    rv3: '"Muy buena atención, los médicos muy atinados en sus tratamientos, me trataron muy humanamente. Recomiendo la clínica al 100%."',
+    rv_date: "Hace 2 meses", rv_date2: "Hace 2 meses", rv_date3: "Hace 2 meses",
+    faq_title: 'Preguntas <em>frecuentes</em>',
+    faq_sub: "¿Tienes dudas? Aquí respondemos las más comunes.",
+    fq1: "¿Necesito cita previa para ir a la clínica?",
+    fa1: "Se recomienda agendar cita para garantizar tu atención en el horario deseado. Puedes hacerlo a través de este sitio web o llamándonos directamente al 222 373 1979.",
+    fq2: "¿Cuáles son los horarios de atención?",
+    fa2: "Abrimos de lunes a viernes de 11am a 7:30pm, y los sábados de 11am a 2:30pm. Los domingos permanecemos cerrados. Te recomendamos llamar para confirmar o agendar tu cita.",
+    fq3: "¿Atienden a niños y adultos mayores?",
+    fa3: "¡Sí! Somos una clínica de atención familiar. Atendemos a pacientes de todas las edades, desde niños hasta adultos mayores, con el mismo nivel de cuidado y profesionalismo.",
+    fq4: "¿La clínica es amigable con la comunidad LGBTQ+?",
+    fa4: "Absolutamente. Clínica Villa Posadas es un espacio incluyente y libre de discriminación. Toda persona merece atención médica digna y respetuosa.",
+    fq5: "¿Cómo llego a la clínica?",
+    fa5: "Nos ubicamos en Blvd. San Felipe 67, Villa Posadas, 72060, Heroica Puebla de Zaragoza, Pue. Puedes buscarnos en Google Maps con el código \"3Q9H+JW Heroica Puebla de Zaragoza\".",
+    fq6: "¿Qué debo llevar a mi primera consulta?",
+    fa6: "Para tu primera visita te pedimos identificación oficial, y si tienes estudios médicos previos (análisis, radiografías, etc.), tráelos para que nuestro médico pueda tener un panorama completo de tu salud.",
+    cta_tag: "Contáctanos",
+    cta_title: '¿Listo para cuidar <em>tu salud</em>?',
+    cta_sub: "Estamos aquí para ti. Agenda tu consulta hoy mismo o comunícate con nosotros por cualquiera de estos medios.",
+    ci_phone: "Teléfono", ci_addr: "Dirección", ci_hours: "Horario",
+    ci_hours_txt: "Lun–Vie 11am–7:30pm · Sáb 11am–2:30pm · Dom cerrado",
+    ci_maps: "Google Maps", ci_maps_link: "Ver en Google Maps →",
+    lgbtq_badge: "Espacio incluyente · LGBTQ+ friendly",
+    cta_form_title: "Solicita tu cita ahora",
+    cta_form_sub: "Completa el formulario y te contactaremos a la brevedad.",
+    cta_form_btn: "Solicitar cita →",
+    cta_success_text: "¡Gracias! Nos pondremos en contacto contigo pronto.",
+    lang_btn: "EN",
+  },
+  en: {
+    nav_services: "Services",
+    nav_why: "Why us?",
+    nav_reviews: "Reviews",
+    nav_contact: "Contact",
+    nav_cta: "Book appointment",
+    stat1: "Google Rating",
+    stat2: "Happy patients",
+    stat3: "Recommended",
+    badge_text: "5.0 — 78 verified reviews",
+    hero_title: 'Your health in <em>expert hands</em>, close to you.',
+    hero_sub: "Outpatient clinic in Puebla with highly qualified doctors, precise diagnoses, and a truly human approach for you and your family.",
+    form_title: "Schedule your appointment",
+    form_sub: "No hidden costs. Response within 24 hours.",
+    f_name: "Name",
+    f_phone: "Phone",
+    f_email: "Email address",
+    f_service: "Service of interest",
+    f_select_opt: "Select a service...",
+    f_msg: "Message (optional)",
+    f_ph_name: "Your name",
+    f_ph_phone: "222 000 0000",
+    f_ph_email: "email@example.com",
+    f_ph_msg: "Tell us about your situation...",
+    f_privacy: "🔒 Your data is protected and confidential.",
+    form_btn: "Request appointment →",
+    success_text: "Thank you! We will contact you shortly.",
+    srv_tag: "Our services",
+    srv_title: 'Comprehensive care for <em>your whole family</em>',
+    srv_sub: "We offer a wide range of outpatient medical services with up-to-date technology and staff committed to your wellbeing.",
+    srv1: "General consultation", srv2: "Family medicine",
+    srv3: "Diagnosis and treatment", srv4: "Pediatrics", srv5: "Other",
+    srv_c1: "General Consultation",
+    srv_c1d: "Complete medical evaluation to detect, prevent and treat conditions with precise and personalized diagnoses.",
+    srv_c2: "Family Medicine",
+    srv_c2d: "Continuous medical care for all members of your family, from the youngest to the elderly.",
+    srv_c3: "Diagnosis & Treatment",
+    srv_c3d: "Effective treatments backed by precise diagnoses. Our doctors explain every step of the process.",
+    srv_c4: "Preventive Care",
+    srv_c4d: "Prevention and monitoring programs to maintain optimal health and detect conditions early.",
+    srv_c5: "Follow-up Consultation",
+    srv_c5d: "Control and monitoring of chronic conditions or recovery. Continuous support from your doctor.",
+    srv_c6: "Health Education",
+    srv_c6d: "Clear and accessible guidance so you understand your diagnosis and make informed decisions about your health.",
+    wb1h: "Perfect rating", wb1p: "Google Maps · 78 reviews",
+    wb2h: "Recommended", wb2p: "By our patients",
+    wb3h: "Safe space", wb3p: "Inclusive environment",
+    wb4h: "The whole family", wb4p: "Care for all ages",
+    why_tag: "Why choose us?",
+    why_title: 'More than a clinic, <em>a team that cares for you</em>',
+    why_sub: "At Clínica Villa Posadas we stand out for combining medical excellence with a genuinely human approach.",
+    wi1h: "Highly trained physicians",
+    wi1p: "Our medical team has years of experience and continuous training to provide you with the best diagnoses.",
+    wi2h: "Human and empathetic care",
+    wi2p: "We explain everything clearly and accompany you at every stage of your health journey.",
+    wi3h: "Precise diagnoses",
+    wi3p: "We use updated methodologies to accurately identify your condition and propose the best treatment.",
+    wi4h: "Inclusive and safe environment",
+    wi4p: "We are an LGBTQ+-friendly clinic. Everyone deserves dignified and respectful medical care.",
+    rev_tag: "Real reviews",
+    rev_title: 'What our <em>patients</em> say',
+    rev_sub: "5.0 rating on Google Maps with more than 78 verified reviews.",
+    rv1: '"Excellent care from the doctors, very human treatment and their diagnoses are always accurate, good facilities and location."',
+    rv2: '"Great place, mainly very good doctors and proper care. They have helped me move forward. Thank you very much."',
+    rv3: '"Very good care, the doctors very accurate in their treatments, they treated me very humanely. I recommend the clinic 100%."',
+    rv_date: "2 months ago", rv_date2: "2 months ago", rv_date3: "2 months ago",
+    faq_title: 'Frequently asked <em>questions</em>',
+    faq_sub: "Have questions? Here are the most common ones answered.",
+    fq1: "Do I need a prior appointment to visit the clinic?",
+    fa1: "An appointment is recommended to guarantee your care at the desired time. You can schedule one through this website or by calling us directly at 222 373 1979.",
+    fq2: "What are the office hours?",
+    fa2: "We are open Monday through Friday from 11am to 7:30pm, and Saturdays from 11am to 2:30pm. We are closed on Sundays. We recommend calling to confirm or schedule your appointment.",
+    fq3: "Do you treat children and the elderly?",
+    fa3: "Yes! We are a family care clinic. We treat patients of all ages, from children to the elderly, with the same level of care and professionalism.",
+    fq4: "Is the clinic LGBTQ+-friendly?",
+    fa4: "Absolutely. Clínica Villa Posadas is an inclusive, discrimination-free space. Every person deserves dignified and respectful medical care.",
+    fq5: "How do I get to the clinic?",
+    fa5: 'We are located at Blvd. San Felipe 67, Villa Posadas, 72060, Heroica Puebla de Zaragoza, Pue. You can find us on Google Maps with the code "3Q9H+JW Heroica Puebla de Zaragoza".',
+    fq6: "What should I bring to my first appointment?",
+    fa6: "For your first visit, please bring an official ID, and if you have previous medical studies (blood tests, X-rays, etc.), bring them so our doctor can have a complete picture of your health.",
+    cta_tag: "Contact us",
+    cta_title: 'Ready to take care of <em>your health</em>?',
+    cta_sub: "We are here for you. Schedule your consultation today or contact us through any of these means.",
+    ci_phone: "Phone", ci_addr: "Address", ci_hours: "Hours",
+    ci_hours_txt: "Mon–Fri 11am–7:30pm · Sat 11am–2:30pm · Sun closed",
+    ci_maps: "Google Maps", ci_maps_link: "View on Google Maps →",
+    lgbtq_badge: "Inclusive space · LGBTQ+ friendly",
+    cta_form_title: "Request your appointment now",
+    cta_form_sub: "Fill out the form and we will contact you shortly.",
+    cta_form_btn: "Request appointment →",
+    cta_success_text: "Thank you! We will contact you shortly.",
+    lang_btn: "ES",
+  }
+};
+
+let currentLang = 'es';
+
+function applyLang(lang) {
+  const t = i18n[lang];
+  // Simple text elements
+  const simple = ['stat1','stat2','stat3','badge-text','form-title','form-sub',
+    'success-text','srv-title','srv-sub','why-title','why-sub',
+    'rev-title','rev-sub','faq-title','faq-sub','rv1','rv2','rv3',
+    'cta-title','cta-sub','cta-form-title','cta-form-sub','cta-success-text','ci_hours_txt'];
+
+  simple.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && t[id.replace(/-/g,'_')]) {
+      const key = id.replace(/-/g,'_');
+      el.innerHTML = t[key] || el.innerHTML;
+    }
+  });
+
+  // hero title
+  document.getElementById('hero-title').innerHTML = t.hero_title;
+  document.getElementById('hero-sub').textContent = t.hero_sub;
+  document.getElementById('badge-text').textContent = t.badge_text;
+  document.getElementById('form-title').textContent = t.form_title;
+  document.getElementById('form-sub').textContent = t.form_sub;
+  document.getElementById('form-btn').textContent = t.form_btn;
+  document.getElementById('form-privacy').textContent = t.f_privacy;
+  document.getElementById('success-text').textContent = t.success_text;
+  // services
+  document.getElementById('srv-title').innerHTML = t.srv_title;
+  document.getElementById('srv-sub').textContent = t.srv_sub;
+  // why
+  document.getElementById('why-title').innerHTML = t.why_title;
+  document.getElementById('why-sub').textContent = t.why_sub;
+  // rev
+  document.getElementById('rev-title').innerHTML = t.rev_title;
+  document.getElementById('rev-sub').textContent = t.rev_sub;
+  document.getElementById('rv1').textContent = t.rv1;
+  document.getElementById('rv2').textContent = t.rv2;
+  document.getElementById('rv3').textContent = t.rv3;
+  // faq
+  document.getElementById('faq-title').innerHTML = t.faq_title;
+  document.getElementById('faq-sub').textContent = t.faq_sub;
+  // cta
+  document.getElementById('cta-title').innerHTML = t.cta_title;
+  document.getElementById('cta-sub').textContent = t.cta_sub;
+  document.getElementById('cta-form-title').textContent = t.cta_form_title;
+  document.getElementById('cta-form-sub').textContent = t.cta_form_sub;
+  document.getElementById('cta-form-btn').textContent = t.cta_form_btn;
+  document.getElementById('cta-success-text').textContent = t.cta_success_text;
+  document.getElementById('ci_hours_txt').textContent = t.ci_hours_txt;
+
+  // data-i18n elements
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (t[key]) el.textContent = t[key];
+  });
+
+  // service cards
+  ['srv_c1','srv_c1d','srv_c2','srv_c2d','srv_c3','srv_c3d','srv_c4','srv_c4d','srv_c5','srv_c5d','srv_c6','srv_c6d'].forEach(k => {
+    const el = document.getElementById(k);
+    if (el && t[k]) el.textContent = t[k];
+  });
+
+  // why blocks
+  ['wb1h','wb1p','wb2h','wb2p','wb3h','wb3p','wb4h','wb4p'].forEach(k => {
+    document.querySelectorAll('[data-i18n="'+k+'"]').forEach(el => { el.textContent = t[k]; });
+  });
+
+  // why items
+  ['wi1h','wi1p','wi2h','wi2p','wi3h','wi3p','wi4h','wi4p'].forEach(k => {
+    const el = document.getElementById(k);
+    if (el && t[k]) el.textContent = t[k];
+  });
+
+  // faq questions/answers
+  for (let i=1; i<=6; i++) {
+    const qEls = document.querySelectorAll('[data-i18n="fq'+i+'"]');
+    qEls.forEach(el => { if (t['fq'+i]) el.textContent = t['fq'+i]; });
+    const aEls = document.querySelectorAll('[data-i18n="fa'+i+'"]');
+    aEls.forEach(el => { if (t['fa'+i]) el.textContent = t['fa'+i]; });
+  }
+
+  // placeholders
+  const phMap = { 'f-name':'f_ph_name','f-phone':'f_ph_phone','f-email':'f_ph_email','f-msg':'f_ph_msg',
+    'cf-name':'f_ph_name','cf-phone':'f_ph_phone','cf-email':'f_ph_email','cf-msg':'f_ph_msg' };
+  Object.entries(phMap).forEach(([id, key]) => {
+    const el = document.getElementById(id);
+    if (el && t[key]) el.placeholder = t[key];
+  });
+
+  // select options
+  ['f-service','cf-service'].forEach(selId => {
+    const sel = document.getElementById(selId);
+    if (!sel) return;
+    const opts = sel.querySelectorAll('option');
+    const keys = ['f_select_opt','srv1','srv2','srv3','srv4','srv5'];
+    opts.forEach((opt, i) => { if (t[keys[i]]) opt.textContent = t[keys[i]]; });
+  });
+
+  // ci_maps_link
+  const mapsLinks = document.querySelectorAll('[data-i18n="ci_maps_link"]');
+  mapsLinks.forEach(el => { if (t.ci_maps_link) el.textContent = t.ci_maps_link; });
+
+  // lang buttons
+  document.getElementById('lang-btn').textContent = t.lang_btn;
+
+  // html lang attr
+  document.documentElement.lang = lang;
+}
+
+function toggleLang() {
+  currentLang = currentLang === 'es' ? 'en' : 'es';
+  applyLang(currentLang);
+}
+
+// FAQ toggle
+function toggleFaq(btn) {
+  const answer = btn.nextElementSibling;
+  const isOpen = btn.classList.contains('open');
+  document.querySelectorAll('.faq-q.open').forEach(b => {
+    b.classList.remove('open');
+    b.nextElementSibling.style.maxHeight = '0';
+  });
+  if (!isOpen) {
+    btn.classList.add('open');
+    answer.style.maxHeight = answer.scrollHeight + 'px';
+  }
+}
+
+// Form submit
+function submitForm() {
+  const wrap = document.getElementById('form-wrap');
+  const msg = document.getElementById('success-msg');
+  wrap.style.display = 'none';
+  msg.style.display = 'block';
+}
+function submitCTAForm() {
+  const wrap = document.getElementById('cta-form-wrap');
+  const msg = document.getElementById('cta-success-msg');
+  wrap.style.display = 'none';
+  msg.style.display = 'block';
+}
+
+// Nav scroll
+window.addEventListener('scroll', () => {
+  document.getElementById('main-nav').classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Hamburger
+function toggleMenu() {
+  document.getElementById('nav-links').classList.toggle('open');
+}
+</script>
+</body>
+</html>
